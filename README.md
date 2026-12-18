@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Archive To App Studio
 
 /skill:migrate-external-project Source: code archive. Migrate the attached project into Lovable.
@@ -22,3 +23,6 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+=======
+
+>>>>>>> 28541dde950787bafefa00ca1c47683c20a9644b

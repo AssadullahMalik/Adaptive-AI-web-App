@@ -1,0 +1,13 @@
+[
+ {"capability":"code","source":"Expo app + Express API","outcome":"rebuilt as TanStack Start web app","status":"done","next_action":"none"},
+ {"capability":"schema","source":"supabase/migrations/0001_init.sql","outcome":"migrate","status":"done","next_action":"none"},
+ {"capability":"records","source":"Supabase tables","outcome":"migrate","status":"accepted","next_action":"skipped by user; can import later"},
+ {"capability":"auth identities","source":"Supabase Auth (email + Google)","outcome":"migrate to Lovable Cloud auth","status":"accepted","next_action":"skipped by user; can import later"},
+ {"capability":"authorization","source":"RLS owner policies","outcome":"recreated","status":"done","next_action":"none"},
+ {"capability":"uploaded file bytes","source":"profile-images, timetable-files, mcq-images buckets","outcome":"not recreated; images analysed in place","status":"accepted","next_action":"none unless user wants stored originals"},
+ {"capability":"AI provider","source":"Google Gemini (GEMINI_API_KEY)","outcome":"replaced with Lovable AI Gateway","status":"done","next_action":"none"},
+ {"capability":"public endpoints","source":"/api/healthz only","outcome":"not needed","status":"accepted","next_action":"none"},
+ {"capability":"push notifications","source":"expo-notifications local reminders","outcome":"reminder settings stored; browser notifications while app open","status":"partial","next_action":"none"},
+ {"capability":"voice","source":"expo-speech / audio upload","outcome":"browser speech recognition + speech synthesis","status":"done","next_action":"none"},
+ {"capability":"verification","source":"-","outcome":"landing, add class, schedule-aware AI chat, home checked","status":"verified","next_action":"image/MCQ/file tools not exercised"}
+]
